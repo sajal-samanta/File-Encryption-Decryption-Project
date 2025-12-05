@@ -142,6 +142,7 @@ java -jar FileCipher.jar --batch batch.txt --password securePass --algorithm XOR
 
 ## 🏗️ **Project Structure**
 
+```
 FileEncryptionUtility/
 ├── src/
 │   └── com/
@@ -158,6 +159,9 @@ FileEncryptionUtility/
 │           └── Main.java
 ├── run.bat
 └── README.txt
+```
+
+
 ---
 
 ## 🔧 **Technical Details**
